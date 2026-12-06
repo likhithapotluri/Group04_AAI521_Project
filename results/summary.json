@@ -1,0 +1,181 @@
+{
+  "data": {
+    "classes": 10,
+    "plantvillage_images": 18160,
+    "train": 12710,
+    "val": 2734,
+    "test": 2716,
+    "near_duplicate_pairs": 283,
+    "plantdoc_images": 746
+  },
+  "baseline": {
+    "name": "SVM (RBF)",
+    "test": {
+      "accuracy": 0.9282032400589102,
+      "macro_precision": 0.9084780098325085,
+      "macro_recall": 0.9252137650463952,
+      "macro_f1": 0.9160887877902038
+    },
+    "plantdoc": {
+      "accuracy": 0.15281501340482573,
+      "macro_precision": 0.06830227539627186,
+      "macro_recall": 0.12236708729389106,
+      "macro_f1": 0.06462129259750414
+    },
+    "latency_ms": 25.220859949999976,
+    "size_mb": 17.912476539611816
+  },
+  "cnn_runs": {
+    "mnv2_bg_s42": {
+      "arch": "mobilenet_v2",
+      "bg_prob": 0.5,
+      "seed": 42,
+      "epochs": 14,
+      "train_minutes": 43.748009860515594,
+      "test": {
+        "accuracy": 0.9642857142857143,
+        "macro_precision": 0.9538916113596757,
+        "macro_recall": 0.9640993208488761,
+        "macro_f1": 0.9586991860658978
+      },
+      "plantdoc": {
+        "accuracy": 0.2949061662198391,
+        "macro_precision": 0.223657324974295,
+        "macro_recall": 0.211994922765226,
+        "macro_f1": 0.15239622800370464
+      }
+    },
+    "mnv2_bg_s7": {
+      "arch": "mobilenet_v2",
+      "bg_prob": 0.5,
+      "seed": 7,
+      "epochs": 15,
+      "train_minutes": 45.05501810709635,
+      "test": {
+        "accuracy": 0.9701767304860088,
+        "macro_precision": 0.9551200645000305,
+        "macro_recall": 0.9696230109255023,
+        "macro_f1": 0.9616116036484886
+      },
+      "plantdoc": {
+        "accuracy": 0.2975871313672922,
+        "macro_precision": 0.26882563047306407,
+        "macro_recall": 0.22024187567640569,
+        "macro_f1": 0.1660245221187184
+      }
+    },
+    "mnv2_bg_s123": {
+      "arch": "mobilenet_v2",
+      "bg_prob": 0.5,
+      "seed": 123,
+      "epochs": 15,
+      "train_minutes": 44.14337774515152,
+      "test": {
+        "accuracy": 0.9683357879234168,
+        "macro_precision": 0.9558166405910871,
+        "macro_recall": 0.9659267300948295,
+        "macro_f1": 0.9601867770744787
+      },
+      "plantdoc": {
+        "accuracy": 0.2935656836461126,
+        "macro_precision": 0.2650978333219813,
+        "macro_recall": 0.21469818378729727,
+        "macro_f1": 0.15873203823118667
+      }
+    },
+    "mnv2_nobg_s42": {
+      "arch": "mobilenet_v2",
+      "bg_prob": 0.0,
+      "seed": 42,
+      "epochs": 15,
+      "train_minutes": 31.94282039006551,
+      "test": {
+        "accuracy": 0.9782768777614138,
+        "macro_precision": 0.9690630424944663,
+        "macro_recall": 0.9787017893258975,
+        "macro_f1": 0.9736776323146291
+      },
+      "plantdoc": {
+        "accuracy": 0.26273458445040215,
+        "macro_precision": 0.20498619623140912,
+        "macro_recall": 0.20461027210765798,
+        "macro_f1": 0.14549544541724935
+      }
+    },
+    "r18_bg_s42": {
+      "arch": "resnet18",
+      "bg_prob": 0.5,
+      "seed": 42,
+      "epochs": 15,
+      "train_minutes": 272.5317520737648,
+      "test": {
+        "accuracy": 0.9867452135493373,
+        "macro_precision": 0.9805101330436617,
+        "macro_recall": 0.9871651871696067,
+        "macro_f1": 0.9837302194637008
+      },
+      "plantdoc": {
+        "accuracy": 0.3002680965147453,
+        "macro_precision": 0.3391620737704593,
+        "macro_recall": 0.22865854950301717,
+        "macro_f1": 0.17667185163710553
+      }
+    }
+  },
+  "mnv2_seed_mean_std": {
+    "test_acc": {
+      "mean": 0.96759941089838,
+      "std": 0.0030137528615141462
+    },
+    "test_macro_f1": {
+      "mean": 0.9601658555962884,
+      "std": 0.0014563215046937117
+    },
+    "field_acc": {
+      "mean": 0.29535299374441465,
+      "std": 0.0020476209539570345
+    },
+    "field_macro_f1": {
+      "mean": 0.15905092945120325,
+      "std": 0.0068197411115805875
+    },
+    "lab_to_field_drop_f1": {
+      "mean": 0.8011149261450852,
+      "std": 0.005366014066970936
+    }
+  },
+  "leaf_attention": {
+    "mnv2_bg_s42": {
+      "leaf_attention_mean": 0.6629102823138237,
+      "leaf_attention_std": 0.10885503753178166
+    },
+    "mnv2_nobg_s42": {
+      "leaf_attention_mean": 0.5872727635999521,
+      "leaf_attention_std": 0.10007663143609784
+    },
+    "leaf_area_share_reference": 0.39044687906901043
+  },
+  "edge": {
+    "Baseline (SVM (RBF))": {
+      "size_mb": 17.912476539611816,
+      "cpu_latency_ms": 25.220859949999976,
+      "test_macro_f1": 0.9160887877902038
+    },
+    "MobileNetV2 FP32": {
+      "size_mb": 10.314519882202148,
+      "cpu_latency_ms": 32.55045013997005,
+      "test_macro_f1": 0.9586991860658978
+    },
+    "MobileNetV2 INT8": {
+      "size_mb": 3.1273536682128906,
+      "cpu_latency_ms": 21.507347439983278,
+      "test_macro_f1": 0.8858600609449117
+    }
+  },
+  "environment": {
+    "torch": "2.14.1+cpu",
+    "device": "cpu",
+    "gpu": null,
+    "quick_mode": false
+  }
+}

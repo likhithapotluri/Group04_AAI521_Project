@@ -1,0 +1,11 @@
+{
+  "mnv2_bg_s42": {
+    "leaf_attention_mean": 0.6629102823138237,
+    "leaf_attention_std": 0.10885503753178166
+  },
+  "mnv2_nobg_s42": {
+    "leaf_attention_mean": 0.5872727635999521,
+    "leaf_attention_std": 0.10007663143609784
+  },
+  "leaf_area_share_reference": 0.39044687906901043
+}

@@ -1,0 +1,13 @@
+path,true,predicted,confidence
+/kaggle/input/plantvillage-dataset/plantvillage dataset/color/Tomato___Late_blight/44de5100-871f-495d-b4c6-70ab89059a68___RS_Late.B 7043.JPG,Late blight,Early blight,0.9983
+/kaggle/input/plantvillage-dataset/plantvillage dataset/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/81e6f827-fdda-4e3d-8af8-ac0fbec4e86b___UF.GRC_YLCV_Lab 08493.JPG,Yellow Leaf Curl Virus,Bacterial spot,0.9956
+/kaggle/input/plantvillage-dataset/plantvillage dataset/color/Tomato___Early_blight/197fa869-c124-436e-b3cd-bced95f52a8e___RS_Erly.B 7834.JPG,Early blight,Septoria leaf spot,0.9933
+/kaggle/input/plantvillage-dataset/plantvillage dataset/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/60834ba9-1f68-480f-95ae-5cc104065948___UF.GRC_YLCV_Lab 08568.JPG,Yellow Leaf Curl Virus,Bacterial spot,0.9906
+/kaggle/input/plantvillage-dataset/plantvillage dataset/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/cf968b6f-7659-4e03-afa6-6fb3f57f47b0___UF.GRC_YLCV_Lab 08498.JPG,Yellow Leaf Curl Virus,Bacterial spot,0.9905
+/kaggle/input/plantvillage-dataset/plantvillage dataset/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/97c12f01-9f88-4895-b0da-90c882f3f79a___UF.GRC_YLCV_Lab 01588.JPG,Yellow Leaf Curl Virus,Late blight,0.9897
+/kaggle/input/plantvillage-dataset/plantvillage dataset/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/f19b732b-44ec-49c7-9cac-2278a8f5fce3___UF.GRC_YLCV_Lab 08569.JPG,Yellow Leaf Curl Virus,Bacterial spot,0.9847
+/kaggle/input/plantvillage-dataset/plantvillage dataset/color/Tomato___Late_blight/f879b7d4-efe4-4b31-8a89-35db50d561c9___RS_Late.B 4897.JPG,Late blight,Early blight,0.9577
+/kaggle/input/plantvillage-dataset/plantvillage dataset/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/adb5b398-73ef-481c-90da-62bad3128135___UF.GRC_YLCV_Lab 08481.JPG,Yellow Leaf Curl Virus,Bacterial spot,0.9548
+/kaggle/input/plantvillage-dataset/plantvillage dataset/color/Tomato___Spider_mites Two-spotted_spider_mite/0ac9558f-1e02-4498-9584-887627587bc0___Com.G_SpM_FL 1148.JPG,Spider mites,healthy,0.9514
+/kaggle/input/plantvillage-dataset/plantvillage dataset/color/Tomato___Early_blight/2586a260-ecf6-40e8-aa11-4b8a50845575___RS_Erly.B 7833.JPG,Early blight,Septoria leaf spot,0.9513
+/kaggle/input/plantvillage-dataset/plantvillage dataset/color/Tomato___Target_Spot/8a3a6a39-5774-4a98-a6a5-9544e425d418___Com.G_TgS_FL 8155.JPG,Target Spot,Septoria leaf spot,0.9507

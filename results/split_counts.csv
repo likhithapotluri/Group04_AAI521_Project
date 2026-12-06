@@ -1,0 +1,12 @@
+,train,val,test,test %
+Bacterial spot,1483,327,317,14.9
+Early blight,699,151,150,15.0
+Late blight,1339,282,288,15.1
+Leaf Mold,664,144,144,15.1
+Septoria leaf spot,1245,264,262,14.8
+Spider mites,1168,250,258,15.4
+Target Spot,980,212,212,15.1
+Yellow Leaf Curl Virus,3750,813,794,14.8
+mosaic virus,264,54,55,14.7
+healthy,1118,237,236,14.8
+Total,12710,2734,2716,15.0
